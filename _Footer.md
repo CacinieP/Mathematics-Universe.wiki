@@ -1,1 +1,1 @@
-内容按 [CC BY-SA 4.0](https://github.com/CacinieP/Mathematics-Universe/blob/main/LICENSE) 共享。源版本：[cb8354a](https://github.com/CacinieP/Mathematics-Universe/commit/cb8354a7e30a23281843faf380a6ec6501d550a6)。请在源仓库修改正文，再重新生成 Wiki。
+内容按 [CC BY-SA 4.0](https://github.com/CacinieP/Mathematics-Universe/blob/main/LICENSE) 共享。源版本：[ab3acd6](https://github.com/CacinieP/Mathematics-Universe/commit/ab3acd67acb938ed0c9d0497c945cdb0eca3aa53)。请在源仓库修改正文，再重新生成 Wiki。
