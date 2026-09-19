@@ -1,16 +1,16 @@
 > [在线阅读版](https://caciniep.github.io/Mathematics-Universe/) · [源仓库](https://github.com/CacinieP/Mathematics-Universe) · [Wiki 首页](https://github.com/CacinieP/Mathematics-Universe/wiki/Home)
 
-<a name="section-贡献指南"></a>
+<a name="section-c23b3122c231cececd2a"></a>
 
 # 贡献指南
 
 感谢你对数学知识体系的关注！本仓库采用协作维护模式，欢迎提交改进。
 
-<a name="section-如何贡献"></a>
+<a name="section-83f9cc87d865b6ff24a6"></a>
 
 ## 如何贡献
 
-<a name="section-1-内容修改"></a>
+<a name="section-dec8e4d0a2c3b84ade0a"></a>
 
 ### 1. 内容修改
 
@@ -19,7 +19,7 @@
 - 难度标注：`[基础]` / `[标准]` / `[进阶]` / `[拓展]`
 - 跨文件引用使用双向链接：`[[文件名]]`
 
-<a name="section-2-新增概念文件"></a>
+<a name="section-97df7f5be8cc0f48b298"></a>
 
 ### 2. 新增概念文件
 
@@ -68,7 +68,7 @@
 ━━━━━━━━━━━━━━
 ```
 
-<a name="section-3-难度标注说明"></a>
+<a name="section-626035488e72a6fed52e"></a>
 
 ### 3. 难度标注说明
 
@@ -79,7 +79,7 @@
 | `[进阶]` | 考研难题、数学专业基础课 | 竞赛/保研 |
 | `[拓展]` | 超出考研范围，深化理解 | 研究生阶段 |
 
-<a name="section-4-提交规范"></a>
+<a name="section-f4e7ce681094b81c0092"></a>
 
 ### 4. 提交规范
 
@@ -87,7 +87,7 @@
 - 修改已有文件时：保留清晰的章节结构，直接修正错误，避免在末尾保留互相矛盾的版本
 - 大改动请先开 Issue 讨论
 
-<a name="section-目录结构约定"></a>
+<a name="section-2bd874a0b2cd9a6f8328"></a>
 
 ## 目录结构约定
 
@@ -103,7 +103,7 @@ NN-模块名/
 - 编号 `01-09` 按知识递进顺序排列
 - 编号 `10+` 保留给工具/策略类文件
 
-<a name="section-数学写作规范"></a>
+<a name="section-b4f125a199618c21ac92"></a>
 
 ## 数学写作规范
 
@@ -115,7 +115,7 @@ NN-模块名/
 - 序列用花体：$`\mathcal{F}`$、$`\mathcal{L}`$
 
 
-<a name="section-在线阅读版与本地检查"></a>
+<a name="section-21ed8be04de4f7923fc9"></a>
 
 ## 在线阅读版与本地检查
 
@@ -141,7 +141,7 @@ python -m mkdocs serve
 PR 会运行构建和链接检查；合并到 `main` 后，GitHub Actions 发布到 GitHub Pages。仓库 Pages 的 Source 应设置为 **GitHub Actions**。
 
 
-<a name="section-github-wiki-同步"></a>
+<a name="section-4904a9c236865f4f3f78"></a>
 
 ## GitHub Wiki 同步
 
@@ -159,7 +159,7 @@ python scripts/prepare_wiki.py --peer ../PEER
 链接与锚点按 Wiki 路由转换，代码示例保持原样。所有页面保留在线阅读入口与 CC BY-SA 4.0 归属信息。修改内容后需要同步两个发布渠道。
 
 
-<a name="section-数学复算检查"></a>
+<a name="section-f339687b0ac331ddcaf6"></a>
 
 ## 数学复算检查
 

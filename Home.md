@@ -1,6 +1,6 @@
 > [在线阅读版](https://caciniep.github.io/Mathematics-Universe/) · [源仓库](https://github.com/CacinieP/Mathematics-Universe) · [Wiki 首页](https://github.com/CacinieP/Mathematics-Universe/wiki/Home)
 
-<a name="section-数学知识体系环环相扣的联系网络"></a>
+<a name="section-c99879dabdbb79704d54"></a>
 
 # 数学知识体系：环环相扣的联系网络
 
@@ -12,7 +12,7 @@
 
 ---
 
-<a name="section--应用侧延伸caciniepmath-to-deep-learning"></a>
+<a name="section-92d71ccddcd1f81d7c5a"></a>
 
 ### 📡 应用侧延伸：[CacinieP/math-to-deep-learning](https://github.com/CacinieP/math-to-deep-learning)
 
@@ -27,7 +27,7 @@
 
 ---
 
-<a name="section-设计哲学"></a>
+<a name="section-579130fcd90b95ce027c"></a>
 
 ## 设计哲学
 
@@ -37,7 +37,7 @@
 2. **历史脉络**：数学思想不是凭空产生的，每个重大概念的诞生都有其历史动因
 3. **思维模型**：提炼出可迁移的结构化思维方法，而非单纯的知识点罗列
 
-<a name="section-知识图谱"></a>
+<a name="section-60dd357bbdf2d54d344e"></a>
 
 ## 知识图谱
 
@@ -56,7 +56,7 @@
                                                     └─────────────────────┘
 ```
 
-<a name="section-目录结构"></a>
+<a name="section-d5b44828a907501e21da"></a>
 
 ## 目录结构
 
@@ -74,7 +74,7 @@
 | 09 | [考研专题](https://github.com/CacinieP/Mathematics-Universe/wiki/09-%E8%80%83%E7%A0%94%E4%B8%93%E9%A2%98) | 考点分析、模拟题详解、综合题、跨学科联系 |
 | 10 | [十天攻坚计划](https://github.com/CacinieP/Mathematics-Universe/wiki/10-%E5%8D%81%E5%A4%A9%E6%94%BB%E5%9D%9A%E8%AE%A1%E5%88%92) | 冲刺复习计划、高频失分点清单 |
 
-<a name="section-难度标注系统"></a>
+<a name="section-0557eb8f9b4f88570b60"></a>
 
 ## 难度标注系统
 
@@ -85,7 +85,7 @@
 - `[进阶]` 考研难题、数学专业基础课水平
 - `[拓展]` 超出考研范围，但有助于深化理解
 
-<a name="section-联系标注系统"></a>
+<a name="section-a6595a5b81fea33897b8"></a>
 
 ## 联系标注系统
 
@@ -100,7 +100,7 @@
 ━━━━━━━━━━━━━━
 ```
 
-<a name="section-如何使用本仓库"></a>
+<a name="section-9079751babe40546c9ab"></a>
 
 ## 如何使用本仓库
 

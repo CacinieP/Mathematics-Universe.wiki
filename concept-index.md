@@ -1,12 +1,12 @@
 > [在线阅读版](https://caciniep.github.io/Mathematics-Universe/) · [源仓库](https://github.com/CacinieP/Mathematics-Universe) · [Wiki 首页](https://github.com/CacinieP/Mathematics-Universe/wiki/Home)
 
-<a name="section-全局索引"></a>
+<a name="section-5a27b9fd83895da101a3"></a>
 
 # 全局索引
 
 > 快速查找任意概念所在文件、前置依赖和跨分支联系。
 
-<a name="section-按概念查找"></a>
+<a name="section-5c54c67cfa1685493fc6"></a>
 
 ## 按概念查找
 
@@ -91,11 +91,11 @@
 | 考点分析与模拟题分类 | [01-08 考点分析与模拟题文件](https://github.com/CacinieP/Mathematics-Universe/wiki/09-%E8%80%83%E7%A0%94%E4%B8%93%E9%A2%98) | 对应科目 | [标准] |
 | 十天冲刺计划 | [十天攻坚计划](https://github.com/CacinieP/Mathematics-Universe/wiki/10-%E5%8D%81%E5%A4%A9%E6%94%BB%E5%9D%9A%E8%AE%A1%E5%88%92--%E5%8D%81%E5%A4%A9%E6%94%BB%E5%9D%9A%E8%AE%A1%E5%88%92) | 全科基础 | [标准] |
 
-<a name="section-按学习路径查找"></a>
+<a name="section-e942ae6f95e52875cedc"></a>
 
 ## 按学习路径查找
 
-<a name="section-路径一考研备考补基础--综合训练"></a>
+<a name="section-392a672c8b8645a47bb8"></a>
 
 ### 路径一：考研备考（补基础 → 综合训练）
 
@@ -119,7 +119,7 @@
 [10-十天攻坚计划]             ← 冲刺阶段使用
 ```
 
-<a name="section-路径二体系构建从点到面"></a>
+<a name="section-1ca1fcf9732a21bacc9a"></a>
 
 ### 路径二：体系构建（从点到面）
 
@@ -135,7 +135,7 @@
 [06-超纲拓展]                 ← 按兴趣选读
 ```
 
-<a name="section-路径三专项突破"></a>
+<a name="section-ce7375bb5a4ae8b8a4b1"></a>
 
 ### 路径三：专项突破
 
@@ -147,11 +147,11 @@
 | 级数敛散性 | [03-高等数学全貌](https://github.com/CacinieP/Mathematics-Universe/wiki/03-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6--%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%E5%85%A8%E8%B2%8C) 第六篇 | [09-模拟题详解-高等数学](https://github.com/CacinieP/Mathematics-Universe/wiki/09-%E8%80%83%E7%A0%94%E4%B8%93%E9%A2%98--05-%E6%A8%A1%E6%8B%9F%E9%A2%98%E8%AF%A6%E8%A7%A3-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6--%E6%A8%A1%E6%8B%9F%E9%A2%98%E8%AF%A6%E8%A7%A3-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6) |
 | 填空题失误 | [10-十天攻坚计划](https://github.com/CacinieP/Mathematics-Universe/wiki/10-%E5%8D%81%E5%A4%A9%E6%94%BB%E5%9D%9A%E8%AE%A1%E5%88%92--%E5%8D%81%E5%A4%A9%E6%94%BB%E5%9D%9A%E8%AE%A1%E5%88%92) Day 1 | 失分点清单 A/B/C/D |
 
-<a name="section-按学科查找"></a>
+<a name="section-e6ea0d95623ac2264cd7"></a>
 
 ## 按学科查找
 
-<a name="section-高等数学8个子模块"></a>
+<a name="section-d70db818b62963b3c78e"></a>
 
 ### 高等数学（8个子模块）
 
@@ -166,7 +166,7 @@
 | 07-常微分方程 | [详解](https://github.com/CacinieP/Mathematics-Universe/wiki/03-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6--07-%E5%B8%B8%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8B--%E5%B8%B8%E5%BE%AE%E5%88%86%E6%96%B9%E7%A8%8B%E8%AF%A6%E8%A7%A3) | 分类求解、特征方程、人口模型 |
 | 08-向量代数与空间解析几何 | [详解](https://github.com/CacinieP/Mathematics-Universe/wiki/03-%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6--08-%E5%90%91%E9%87%8F%E4%BB%A3%E6%95%B0%E4%B8%8E%E7%A9%BA%E9%97%B4%E8%A7%A3%E6%9E%90%E5%87%A0%E4%BD%95--%E5%90%91%E9%87%8F%E4%BB%A3%E6%95%B0%E4%B8%8E%E7%A9%BA%E9%97%B4%E8%A7%A3%E6%9E%90%E5%87%A0%E4%BD%95%E8%AF%A6%E8%A7%A3) | 向量运算、空间曲线曲面（数一） |
 
-<a name="section-线性代数6个子模块"></a>
+<a name="section-333a128b08dcca815983"></a>
 
 ### 线性代数（6个子模块）
 
@@ -179,7 +179,7 @@
 | 05-特征值 | [详解](https://github.com/CacinieP/Mathematics-Universe/wiki/04-%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0--05-%E7%89%B9%E5%BE%81%E5%80%BC%E4%B8%8E%E7%89%B9%E5%BE%81%E5%90%91%E9%87%8F--%E7%89%B9%E5%BE%81%E5%80%BC%E4%B8%8E%E7%89%B9%E5%BE%81%E5%90%91%E9%87%8F%E8%AF%A6%E8%A7%A3) | 特征方程、对角化、实对称矩阵 |
 | 06-二次型 | [详解](https://github.com/CacinieP/Mathematics-Universe/wiki/04-%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0--06-%E4%BA%8C%E6%AC%A1%E5%9E%8B--%E4%BA%8C%E6%AC%A1%E5%9E%8B%E8%AF%A6%E8%A7%A3) | 标准化、正定判别、Hessian |
 
-<a name="section-概率论与数理统计6个子模块"></a>
+<a name="section-e06519a193e23436df63"></a>
 
 ### 概率论与数理统计（6个子模块）
 
@@ -192,7 +192,7 @@
 | 05-极限定理 | [详解](https://github.com/CacinieP/Mathematics-Universe/wiki/05-%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1--05-%E5%A4%A7%E6%95%B0%E5%AE%9A%E5%BE%8B%E4%B8%8E%E4%B8%AD%E5%BF%83%E6%9E%81%E9%99%90%E5%AE%9A%E7%90%86--%E5%A4%A7%E6%95%B0%E5%AE%9A%E5%BE%8B%E4%B8%8E%E4%B8%AD%E5%BF%83%E6%9E%81%E9%99%90%E5%AE%9A%E7%90%86%E8%AF%A6%E8%A7%A3) | WLLN、SLLN、CLT |
 | 06-数理统计 | [详解](https://github.com/CacinieP/Mathematics-Universe/wiki/05-%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1--06-%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1%E5%9F%BA%E7%A1%80--%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1%E5%9F%BA%E7%A1%80%E8%AF%A6%E8%A7%A3) | 抽样分布、MLE、假设检验 |
 
-<a name="section-按题型查找考研"></a>
+<a name="section-885411d4cf2746921949"></a>
 
 ## 按题型查找（考研）
 
@@ -208,7 +208,7 @@
 | 计算题（概率） | 二维分布、参数估计 | [05-全貌](https://github.com/CacinieP/Mathematics-Universe/wiki/05-%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1--%E6%A6%82%E7%8E%87%E8%AE%BA%E5%85%A8%E8%B2%8C) 2/3/6 | 中高 |
 | 综合题 | 高数+线代+概率三科交叉 | [09-综合分析](https://github.com/CacinieP/Mathematics-Universe/wiki/09-%E8%80%83%E7%A0%94%E4%B8%93%E9%A2%98--%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%E7%BB%BC%E5%90%88%E5%88%86%E6%9E%90) 3.1 + [10-Day7](https://github.com/CacinieP/Mathematics-Universe/wiki/10-%E5%8D%81%E5%A4%A9%E6%94%BB%E5%9D%9A%E8%AE%A1%E5%88%92--%E5%8D%81%E5%A4%A9%E6%94%BB%E5%9D%9A%E8%AE%A1%E5%88%92) | 高 |
 
-<a name="section-核心联系速查"></a>
+<a name="section-5e6362531994975f90b9"></a>
 
 ## 核心联系速查
 
